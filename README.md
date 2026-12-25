@@ -4,6 +4,10 @@ Site estático gerado a partir do app **Gameplays Filmes 0.7.4** (NzSeries), com
 
 O app desktop já era uma PWA/web app. O que foi adicionado são apenas arquivos de hospedagem e um proxy para o backend original (`https://series.nzapps.online`), porque o frontend chama `/api/*` e `/tmdb/*` no mesmo domínio.
 
+- Repositório: https://github.com/maguelcamarao-hue/gameplays-filmes-site
+- Publicar na Vercel: https://vercel.com/new/clone?repository-url=https://github.com/maguelcamarao-hue/gameplays-filmes-site
+- Publicar na Netlify: https://app.netlify.com/start/deploy?repository=https://github.com/maguelcamarao-hue/gameplays-filmes-site
+
 ## Estrutura
 
 ```
