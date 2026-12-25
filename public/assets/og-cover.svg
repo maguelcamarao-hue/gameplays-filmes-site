@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="og-cinema-light" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#e51937" stop-opacity="0.16"/>
+      <stop offset="52%" stop-color="#18181d" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="og-vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="40%" stop-color="#070709" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#030304" stop-opacity="0.88"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#070709"/>
+  <rect width="1200" height="630" fill="url(#og-cinema-light)"/>
+  <rect width="1200" height="630" fill="url(#og-vignette)"/>
+  <!-- Wordmark centralizada -->
+  <g transform="translate(274, 256) scale(3.15)">
+    <path d="M2 30V6H7.2L18.8 22.8V6H24V30H18.8L7.2 13.2V30H2Z" fill="#f4f4f5"/>
+    <path d="M27.5 6H49L45.2 10.6H27.5V6Z" fill="#f4f4f5"/>
+    <path d="M31.3 25.4H49V30H27.5L31.3 25.4Z" fill="#f4f4f5"/>
+    <path d="M49 6L33.2 30H27.5L43.3 6H49Z" fill="#e51937"/>
+    <text x="61" y="25.5" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-size="18.5" font-weight="600" letter-spacing="4.6" fill="#d4d4d8">SERIES</text>
+  </g>
+</svg>

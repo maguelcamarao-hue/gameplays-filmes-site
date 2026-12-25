@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 36" fill="none" role="img" aria-label="NzSeries">
+  <!-- Monograma NZ -->
+  <path d="M2 30V6H7.2L18.8 22.8V6H24V30H18.8L7.2 13.2V30H2Z" fill="#f4f4f5"/>
+  <path d="M27.5 6H49L45.2 10.6H27.5V6Z" fill="#f4f4f5"/>
+  <path d="M31.3 25.4H49V30H27.5L31.3 25.4Z" fill="#f4f4f5"/>
+  <path d="M49 6L33.2 30H27.5L43.3 6H49Z" fill="#e51937"/>
+  <!-- Wordmark SERIES -->
+  <text x="61" y="25.5" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-size="18.5" font-weight="600" letter-spacing="4.6" fill="#d4d4d8">SERIES</text>
+</svg>

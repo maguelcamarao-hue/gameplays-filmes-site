@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /tmdb/
+Sitemap: https://series.nzapps.online/sitemap.xml

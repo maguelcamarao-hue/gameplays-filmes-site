@@ -1,0 +1,14 @@
+{
+  "name": "gameplays-filmes-site",
+  "version": "0.7.4",
+  "private": true,
+  "type": "module",
+  "description": "Site do Gameplays Filmes portado do app desktop (NzSeries 0.7.4) sem alterar os arquivos do app.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

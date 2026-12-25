@@ -1,0 +1,5 @@
+/entrar /index.html 200
+/criar-conta /index.html 200
+/recuperar-senha /index.html 200
+/redefinir-senha /index.html 200
+/verificar-email /index.html 200

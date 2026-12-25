@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "proxy": {
+    "entrypoint": "proxy.js",
+    "matcher": ["/api/:path*", "/tmdb/:path*"]
+  },
+  "rewrites": [
+    { "source": "/entrar", "destination": "/index.html" },
+    { "source": "/criar-conta", "destination": "/index.html" },
+    { "source": "/recuperar-senha", "destination": "/index.html" },
+    { "source": "/redefinir-senha", "destination": "/index.html" },
+    { "source": "/verificar-email", "destination": "/index.html" }
+  ]
+}
